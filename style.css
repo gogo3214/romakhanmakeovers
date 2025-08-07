@@ -1,168 +1,211 @@
-/* Reset & Base */
+/* ========== GLOBAL STYLES ========== */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
 }
 
 body, html {
-  width: 100%;
-  height: 100%;
-  font-family: 'Segoe UI', sans-serif;
-  background-color: #000;
-  color: #FFD700;
   scroll-behavior: smooth;
+  overflow-x: hidden;
+  background: #000;
+  color: gold;
 }
 
-/* Navbar */
+/* ========== NAVBAR ========== */
 nav {
-  background-color: #000;
   position: fixed;
   top: 0;
   width: 100%;
-  z-index: 1000;
+  background: rgba(0, 0, 0, 0.8);
+  z-index: 999;
   padding: 10px 0;
-  text-align: center;
 }
 
-nav a {
-  color: #FFD700;
-  margin: 0 20px;
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+}
+
+nav ul li {
+  margin: 0 15px;
+}
+
+nav ul li a {
   text-decoration: none;
+  color: gold;
   font-weight: bold;
-  transition: color 0.3s ease;
+  transition: color 0.3s;
 }
 
-nav a:hover {
-  color: #fff;
+nav ul li a:hover {
+  color: white;
 }
 
-/* Video Sections */
+/* ========== FLOATING ICONS ========== */
+.floating-icons {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.floating-icons a {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background-size: cover;
+  background-position: center;
+  animation: sparkle 2s infinite ease-in-out;
+}
+
+.floating-icons .whatsapp {
+  background-image: url('https://cdn-icons-png.flaticon.com/512/124/124034.png');
+}
+
+.floating-icons .instagram {
+  background-image: url('https://cdn-icons-png.flaticon.com/512/174/174855.png');
+}
+
+@keyframes sparkle {
+  0%, 100% { transform: scale(1); box-shadow: 0 0 10px gold; }
+  50% { transform: scale(1.1); box-shadow: 0 0 20px #fff; }
+}
+
+/* ========== VIDEO SECTIONS ========== */
 .video-section {
   position: relative;
   height: 100vh;
-  overflow: hidden;
+  width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 2rem;
 }
 
-.video-section video {
+video {
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
   position: absolute;
   top: 0;
   left: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
   z-index: -1;
 }
 
 .overlay-text {
-  position: relative;
-  top: 50%;
-  transform: translateY(-50%);
-  text-align: center;
-  color: #FFD700;
-  padding: 0 20px;
+  z-index: 2;
+  max-width: 90%;
   animation: fadeIn 2s ease-in-out;
+  background: rgba(0, 0, 0, 0.4);
+  padding: 20px;
+  border-radius: 10px;
 }
 
 .overlay-text h1, .overlay-text h2 {
-  font-size: 3rem;
-  margin-bottom: 10px;
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
 }
 
 .overlay-text p {
   font-size: 1.2rem;
 }
 
-/* Floating Icons */
-.floating-icons {
-  position: fixed;
-  bottom: 20px;
-  right: 20px;
-  z-index: 999;
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
 }
 
-.floating-icons a {
-  display: block;
-  margin: 10px 0;
-  transition: transform 0.3s ease;
-}
-
-.floating-icons a:hover {
-  transform: scale(1.1);
-}
-
-/* Gallery Page */
-.gallery-container {
-  padding-top: 80px;
+/* ========== GALLERY PAGE ========== */
+.gallery {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 20px;
-  background-color: #111;
+  padding: 120px 20px 40px; /* Extra top padding due to navbar */
+  background-color: #000;
 }
 
-.gallery-container img {
+.gallery img {
   width: 250px;
-  height: 350px;
+  height: auto;
+  margin: 10px;
+  border: 4px solid gold;
   border-radius: 10px;
-  border: 2px solid #FFD700;
-  transition: transform 0.3s;
+  transition: transform 0.3s ease;
 }
 
-.gallery-container img:hover {
+.gallery img:hover {
   transform: scale(1.05);
 }
 
-/* Contact Page */
-.contact-container {
-  padding-top: 100px;
-  color: #FFD700;
+/* ========== CONTACT PAGE ========== */
+.contact-form {
+  padding: 120px 20px 40px;
   text-align: center;
 }
 
-.contact-container form {
-  margin-top: 20px;
+.contact-form h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: gold;
 }
 
-.contact-container input, .contact-container textarea {
-  width: 80%;
+.contact-form form {
+  max-width: 600px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
   padding: 10px;
-  margin: 10px 0;
   border-radius: 5px;
   border: none;
   outline: none;
+  font-size: 1rem;
+  background: #222;
+  color: gold;
 }
 
-.contact-container button {
-  padding: 10px 20px;
-  background-color: #FFD700;
-  color: #000;
+.contact-form button {
+  background: gold;
+  color: black;
+  padding: 10px;
   font-weight: bold;
   border: none;
   border-radius: 5px;
   cursor: pointer;
 }
 
-.contact-container button:hover {
-  background-color: #fff;
-  color: #000;
+.contact-form button:hover {
+  background: white;
+  color: black;
 }
 
-/* Animations */
-@keyframes fadeIn {
-  from {opacity: 0; transform: translateY(20px);}
-  to {opacity: 1; transform: translateY(0);}
-}
-
-/* Responsive */
-@media screen and (max-width: 768px) {
+/* ========== MOBILE ========== */
+@media (max-width: 768px) {
   .overlay-text h1, .overlay-text h2 {
-    font-size: 2rem;
+    font-size: 1.8rem;
   }
+
   .overlay-text p {
     font-size: 1rem;
   }
-  .gallery-container img {
-    width: 45%;
+
+  nav ul {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .gallery img {
+    width: 90%;
   }
 }
