@@ -147,44 +147,34 @@ video {
 
 /* Contact Page */
 .contact-form {
-  padding: 100px 20px 40px;
+  background: black;
+  color: gold;
+  padding: 40px;
   text-align: center;
-}
-
-.contact-form form {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  justify-content: center;
-  margin-bottom: 20px;
 }
 
 .contact-form input,
 .contact-form select,
 .contact-form textarea {
+  margin: 10px;
   padding: 10px;
-  border-radius: 5px;
+  width: 250px;
   border: none;
-  font-size: 1rem;
-  width: 200px;
+  border-radius: 5px;
 }
 
-.contact-form textarea {
-  width: 420px;
-  height: 100px;
-  resize: none;
-}
-
-.contact-form input[type="submit"] {
-  background-color: gold;
+.contact-form button {
+  background: gold;
   color: black;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
   font-weight: bold;
   cursor: pointer;
-  width: auto;
 }
 
-.contact-form input[type="submit"]:hover {
-  background-color: white;
+.contact-form button:hover {
+  background: white;
 }
 
 /* Responsive */
