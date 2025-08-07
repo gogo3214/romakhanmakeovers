@@ -26,14 +26,15 @@
 
 <!-- Contact Form Section -->
 <section class="contact-section">
-  <form>
-    <input type="text" placeholder="Your Name" required />
-    <input type="tel" placeholder="Phone Number" required />
-    <input type="date" required />
-    <input type="time" required />
-    <textarea placeholder="Additional Message (Optional)"></textarea>
-    <button type="submit">Book Appointment</button>
-  </form>
+  <form onsubmit="sendToWhatsApp(); return false;">
+  <input type="text" id="name" placeholder="Your Name" required />
+  <input type="tel" id="phone" placeholder="Phone Number" required />
+  <input type="date" id="date" required />
+  <input type="time" id="time" required />
+  <textarea id="message" placeholder="Additional Message (Optional)"></textarea>
+  <button type="submit">Book Appointment</button>
+</form>
+
 </section>
 
 </body>
