@@ -5,56 +5,103 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>About | Roma Khan Makeovers</title>
   <style>
-    body, html {
+    * {
       margin: 0;
       padding: 0;
+      box-sizing: border-box;
       font-family: 'Segoe UI', sans-serif;
+    }
+
+    body, html {
       background: black;
       color: gold;
     }
 
+    /* Navbar */
     nav {
       position: fixed;
       top: 0;
       width: 100%;
-      background: rgba(0, 0, 0, 0.85);
-      z-index: 999;
-      padding: 10px 0;
+      background: rgba(0, 0, 0, 0.9);
+      z-index: 1000;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+    }
+
+    nav .logo {
+      font-weight: bold;
+      color: gold;
+      font-size: 1.2rem;
     }
 
     nav ul {
       display: flex;
-      justify-content: center;
       list-style: none;
-      margin: 0;
-      padding: 0;
     }
 
     nav ul li {
-      margin: 0 20px;
+      margin: 0 15px;
     }
 
     nav ul li a {
       color: gold;
       text-decoration: none;
       font-weight: bold;
-      transition: color 0.3s;
     }
 
     nav ul li a:hover {
       color: white;
     }
 
-    /* ✅ About Section */
+    /* Hamburger */
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      cursor: pointer;
+    }
+
+    .hamburger span {
+      height: 3px;
+      width: 25px;
+      background: gold;
+      margin: 4px 0;
+      border-radius: 2px;
+    }
+
+    /* Responsive Navbar */
+    @media (max-width: 768px) {
+      nav ul {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background: rgba(0, 0, 0, 0.95);
+        position: absolute;
+        top: 60px;
+        left: 0;
+        text-align: center;
+      }
+
+      nav ul.active {
+        display: flex;
+      }
+
+      .hamburger {
+        display: flex;
+      }
+    }
+
+    /* About Section */
     .about-section {
       position: relative;
-      background: url('aboutimg.jpg') no-repeat center center/cover; /* Replace this name */
+      background: url('aboutimg.jpg') no-repeat center center/cover;
       height: 100vh;
       display: flex;
       align-items: center;
       justify-content: center;
       padding: 2rem;
-      color: gold;
+      text-align: center;
     }
 
     .about-overlay {
@@ -62,7 +109,6 @@
       padding: 2rem;
       border-radius: 10px;
       max-width: 800px;
-      text-align: center;
       animation: fadeIn 1.5s ease-in-out;
     }
 
@@ -81,11 +127,27 @@
       to { opacity: 1; transform: translateY(0); }
     }
 
+    @media (max-width: 768px) {
+      .about-section {
+        height: auto;
+        padding: 5rem 1rem 2rem 1rem;
+      }
+
+      .about-overlay h1 {
+        font-size: 2rem;
+      }
+
+      .about-overlay p {
+        font-size: 1rem;
+      }
+    }
+
+    /* Floating Icons */
     .floating-icons {
       position: fixed;
       bottom: 20px;
       right: 20px;
-      z-index: 1000;
+      z-index: 1001;
       display: flex;
       flex-direction: column;
       gap: 10px;
@@ -112,26 +174,6 @@
       0%, 100% { transform: scale(1); box-shadow: 0 0 10px gold; }
       50% { transform: scale(1.1); box-shadow: 0 0 20px #fff; }
     }
-
-    @media (max-width: 768px) {
-      .about-section {
-        height: auto;
-        padding: 4rem 1rem;
-      }
-
-      .about-overlay h1 {
-        font-size: 2rem;
-      }
-
-      .about-overlay p {
-        font-size: 1rem;
-      }
-
-      nav ul {
-        flex-direction: column;
-        gap: 10px;
-      }
-    }
   </style>
 </head>
 <body>
@@ -142,9 +184,15 @@
     <a href="https://instagram.com/romakhan_makeovers" target="_blank" class="instagram"></a>
   </div>
 
-  <!-- Navigation -->
+  <!-- Navbar -->
   <nav>
-    <ul>
+    <div class="logo">Roma Khan</div>
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <ul id="nav-links">
       <li><a href="index.html">Home</a></li>
       <li><a href="gallery.html">Gallery</a></li>
       <li><a href="contact.html">Contact</a></li>
@@ -164,5 +212,12 @@
     </div>
   </section>
 
+  <script>
+    function toggleMenu() {
+      document.getElementById('nav-links').classList.toggle('active');
+    }
+  </script>
+
 </body>
 </html>
+
