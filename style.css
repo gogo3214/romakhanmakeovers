@@ -205,3 +205,49 @@ form button:hover {
     width: 90%;
   }
 }
+.about-section {
+  padding: 6rem 2rem 2rem;
+  background: black;
+  color: gold;
+  text-align: center;
+}
+
+.about-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.about-img {
+  width: 300px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px gold;
+}
+
+.about-container p {
+  max-width: 500px;
+  text-align: left;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .about-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about-img {
+    width: 90%;
+  }
+
+  .about-container p {
+    text-align: center;
+  }
+}
+
