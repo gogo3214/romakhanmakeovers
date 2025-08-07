@@ -1,14 +1,15 @@
-/* Reset & Base */
+/* Basic Reset */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
   font-family: 'Segoe UI', sans-serif;
 }
+
 body, html {
   scroll-behavior: smooth;
   overflow-x: hidden;
-  background-color: #000;
+  background: #000;
   color: gold;
 }
 
@@ -17,59 +18,33 @@ nav {
   position: fixed;
   top: 0;
   width: 100%;
-  background: #000;
+  background: rgba(0, 0, 0, 0.8);
   z-index: 999;
-  padding: 15px 0;
+  padding: 10px 0;
 }
+
 nav ul {
-  list-style: none;
   display: flex;
   justify-content: center;
-  gap: 40px;
+  list-style: none;
 }
+
+nav ul li {
+  margin: 0 15px;
+}
+
 nav ul li a {
-  color: gold;
   text-decoration: none;
+  color: gold;
   font-weight: bold;
+  transition: color 0.3s;
 }
-nav ul li a:hover {
+
+nav ul li a:hover, nav ul li a.active {
   color: white;
 }
 
-/* Video Sections */
-.video-section {
-  position: relative;
-  height: 100vh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  overflow: hidden;
-}
-.video-section video {
-  position: absolute;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  top: 0;
-  left: 0;
-  z-index: -1;
-}
-.overlay-text {
-  background: rgba(0, 0, 0, 0.5);
-  padding: 20px 30px;
-  border-radius: 10px;
-  text-align: center;
-  animation: fadeIn 1.5s ease-in-out;
-}
-.overlay-text h1, .overlay-text h2 {
-  font-size: 2.5rem;
-  margin-bottom: 10px;
-}
-.overlay-text p {
-  font-size: 1.2rem;
-}
-
-/* Floating Social Icons */
+/* Floating Icons */
 .floating-icons {
   position: fixed;
   bottom: 20px;
@@ -77,8 +52,9 @@ nav ul li a:hover {
   z-index: 1000;
   display: flex;
   flex-direction: column;
-  gap: 15px;
+  gap: 10px;
 }
+
 .floating-icons a {
   width: 45px;
   height: 45px;
@@ -87,78 +63,151 @@ nav ul li a:hover {
   background-position: center;
   animation: sparkle 2s infinite ease-in-out;
 }
+
 .floating-icons .whatsapp {
   background-image: url('https://cdn-icons-png.flaticon.com/512/124/124034.png');
 }
+
 .floating-icons .instagram {
   background-image: url('https://cdn-icons-png.flaticon.com/512/174/174855.png');
 }
+
 @keyframes sparkle {
   0%, 100% { transform: scale(1); box-shadow: 0 0 10px gold; }
-  50% { transform: scale(1.1); box-shadow: 0 0 20px white; }
+  50% { transform: scale(1.1); box-shadow: 0 0 20px #fff; }
 }
 
-/* Contact Page Form */
-form {
-  margin-top: 100px;
+/* Video Sections */
+video {
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: -1;
+}
+
+.video-section {
+  position: relative;
+  height: 100vh;
+  width: 100vw;
   display: flex;
-  flex-wrap: wrap;
+  align-items: center;
   justify-content: center;
-  gap: 10px;
+  text-align: center;
+  padding: 2rem;
+  color: gold;
+}
+
+.overlay-text {
+  z-index: 2;
+  max-width: 90%;
+  animation: fadeIn 2s ease-in-out;
+  background: rgba(0, 0, 0, 0.4);
   padding: 20px;
+  border-radius: 10px;
 }
-form input, form select, form textarea, form button {
-  padding: 10px;
-  border: none;
-  border-radius: 5px;
-  font-size: 1rem;
+
+.overlay-text h1, .overlay-text h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
 }
-form input, form select {
-  width: 150px;
+
+.overlay-text p {
+  font-size: 1.2rem;
 }
-form textarea {
-  width: 300px;
-  height: 80px;
-}
-form button {
-  background-color: gold;
-  color: black;
-  cursor: pointer;
-}
-form button:hover {
-  background-color: white;
-  color: black;
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
 }
 
 /* Gallery Page */
-.gallery-container {
-  margin-top: 100px;
-  padding: 20px;
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 15px;
+  padding: 100px 20px 40px; /* Extra top padding for fixed navbar */
+  background-color: black;
 }
-.gallery-container img {
-  width: 100%;
-  border: 2px solid gold;
+
+.gallery img {
+  max-width: 300px;
+  height: auto;
+  border: 3px solid gold;
   border-radius: 10px;
-  transition: transform 0.3s ease;
+  transition: transform 0.3s;
 }
-.gallery-container img:hover {
+
+.gallery img:hover {
   transform: scale(1.05);
 }
 
+/* Contact Page */
+.contact-form {
+  padding: 100px 20px 40px;
+  text-align: center;
+}
+
+.contact-form form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+  font-size: 1rem;
+  width: 200px;
+}
+
+.contact-form textarea {
+  width: 420px;
+  height: 100px;
+  resize: none;
+}
+
+.contact-form input[type="submit"] {
+  background-color: gold;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  width: auto;
+}
+
+.contact-form input[type="submit"]:hover {
+  background-color: white;
+}
+
 /* Responsive */
-@media screen and (max-width: 768px) {
-  .overlay-text h1, .overlay-text h2 {
-    font-size: 1.5rem;
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
   }
+
+  .overlay-text h1, .overlay-text h2 {
+    font-size: 1.8rem;
+  }
+
   .overlay-text p {
     font-size: 1rem;
   }
-  nav ul {
-    flex-direction: column;
-    gap: 10px;
+
+  .gallery img {
+    max-width: 90vw;
+  }
+
+  .contact-form textarea {
+    width: 90vw;
   }
 }
-
