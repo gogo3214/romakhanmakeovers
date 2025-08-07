@@ -34,6 +34,28 @@
   <textarea id="message" placeholder="Additional Message (Optional)"></textarea>
   <button type="submit">Book Appointment</button>
 </form>
+  <script>
+function sendToWhatsApp() {
+  var name = document.getElementById("name").value;
+  var phone = document.getElementById("phone").value;
+  var date = document.getElementById("date").value;
+  var time = document.getElementById("time").value;
+  var message = document.getElementById("message").value;
+
+  var whatsappMessage =
+    "*Booking Inquiry*\n" +
+    "👤 Name: " + name + "\n" +
+    "📞 Phone: " + phone + "\n" +
+    "📅 Date: " + date + "\n" +
+    "⏰ Time: " + time + "\n" +
+    "📝 Message: " + message;
+
+  var encodedMessage = encodeURIComponent(whatsappMessage);
+  var whatsappURL = "https://wa.me/919989556147?text=" + encodedMessage;
+
+  window.open(whatsappURL, "_blank");
+}
+</script>
 
 </section>
 
