@@ -1,71 +1,180 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5N2QCLPM"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Contact | Roma Khan Makeovers</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-
-<!-- Floating Icons -->
-<div class="floating-icons">
-  <a href="https://wa.me/919989556147" target="_blank" class="whatsapp"></a>
-  <a href="https://instagram.com/romakhan_makeovers" target="_blank" class="instagram"></a>
-</div>
-
-<!-- Navbar -->
-<nav>
-  <ul>
-    <li><a href="index.html">Home</a></li>
-    <li><a href="gallery.html">Gallery</a></li>
-    <li><a href="contact.html">Contact</a></li>
-    <li><a href="about.html">About</a></li>
-  </ul>
-</nav>
-
-<!-- Contact Form Section -->
-<section class="contact-section">
-  <form onsubmit="sendToWhatsApp(); return false;">
-  <input type="text" id="name" placeholder="Your Name" required />
-  <input type="tel" id="phone" placeholder="Phone Number" required />
-  <input type="date" id="date" required />
-  <input type="time" id="time" required />
-  <textarea id="message" placeholder="Additional Message (Optional)"></textarea>
-  <button type="submit">Book Appointment</button>
-</form>
+  <!-- Google Tag Manager -->
   <script>
-function sendToWhatsApp() {
-  var name = document.getElementById("name").value;
-  var phone = document.getElementById("phone").value;
-  var date = document.getElementById("date").value;
-  var time = document.getElementById("time").value;
-  var message = document.getElementById("message").value;
+  (function(w,d,s,l,i){
+    w[l]=w[l]||[];
+    w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});
+    var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';
+    j.async=true;
+    j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
+    f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-5N2QCLPM');
+  </script>
+  <!-- End Google Tag Manager -->
 
-  var whatsappMessage =
-    "*Booking Inquiry*\n" +
-    "👤 Name: " + name + "\n" +
-    "📞 Phone: " + phone + "\n" +
-    "📅 Date: " + date + "\n" +
-    "⏰ Time: " + time + "\n" +
-    "📝 Message: " + message;
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Roma Khan Makeovers in Hyderabad for bridal, celebrity, fashion and occasion makeup bookings.">
+  <title>Book an Appointment | Roma Khan Makeovers</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
 
-  var encodedMessage = encodeURIComponent(whatsappMessage);
-  var whatsappURL = "https://wa.me/919989556147?text=" + encodedMessage;
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript>
+    <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5N2QCLPM"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe>
+  </noscript>
 
-  window.open(whatsappURL, "_blank");
-}
-</script>
+  <header class="site-header">
+    <nav class="main-nav">
+      <a href="index.html" class="brand-name">ROMA KHAN</a>
 
-</section>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html">Portfolio</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+
+      <a href="contact.html" class="nav-booking">BOOK NOW</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="editorial-page-hero contact-hero">
+      <p class="eyebrow">YOUR BEAUTY EXPERIENCE STARTS HERE</p>
+      <h1>Let's Talk <em>Beauty.</em></h1>
+      <p>Tell us about your occasion and the look you have in mind.</p>
+    </section>
+
+    <section class="booking-section">
+      <div class="booking-intro">
+        <p class="eyebrow">BOOKINGS & ENQUIRIES</p>
+        <h2>Let's Create Your <em>Perfect Look.</em></h2>
+        <p>
+          Share a few details below. Your enquiry will be prepared as a
+          WhatsApp message so the team can get back to you.
+        </p>
+
+        <div class="contact-details">
+          <div>
+            <span>WHATSAPP / PHONE</span>
+            <a href="https://wa.me/919989556147" target="_blank" rel="noopener">
+              +91 99895 56147
+            </a>
+          </div>
+          <div>
+            <span>INSTAGRAM</span>
+            <a href="https://instagram.com/romakhan_makeovers" target="_blank" rel="noopener">
+              @romakhan_makeovers
+            </a>
+          </div>
+          <div>
+            <span>LOCATION</span>
+            <p>Hyderabad, India</p>
+          </div>
+        </div>
+      </div>
+
+      <form class="booking-form" id="bookingForm">
+        <p class="eyebrow">APPOINTMENT ENQUIRY</p>
+
+        <label for="name">Your Name *</label>
+        <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+
+        <label for="phone">Phone Number *</label>
+        <input type="tel" id="phone" name="phone" placeholder="Enter your phone number"
+          pattern="[0-9+\-\s()]{7,20}" required>
+
+        <label for="service">Service Required *</label>
+        <select id="service" name="service" required>
+          <option value="">Select a service</option>
+          <option>Bridal Makeup</option>
+          <option>Celebrity Makeup</option>
+          <option>Party Makeup</option>
+          <option>Fashion / Editorial Makeup</option>
+          <option>Other</option>
+        </select>
+
+        <label for="date">Preferred Date *</label>
+        <input type="date" id="date" name="date" required>
+
+        <label for="time">Preferred Time</label>
+        <input type="time" id="time" name="time">
+
+        <label for="message">Tell Us More</label>
+        <textarea id="message" name="message" rows="4"
+          placeholder="Your occasion, venue or any details you'd like to share..."></textarea>
+
+        <button type="submit" class="gold-button">SEND ENQUIRY ON WHATSAPP</button>
+        <p class="form-note">Submitting this form opens WhatsApp with your enquiry. Your booking is confirmed only after direct communication.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a href="index.html" class="footer-brand">ROMA KHAN MAKEOVERS</a>
+    <p>Artistry that celebrates you.</p>
+    <div class="footer-links">
+      <a href="https://instagram.com/romakhan_makeovers" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://wa.me/919989556147" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+    <p class="copyright">© <span class="current-year"></span> Roma Khan Makeovers. All rights reserved.</p>
+  </footer>
+
   <script src="music.js"></script>
+  <script>
+    const menuButton = document.querySelector('.menu-toggle');
+    const navLinks = document.querySelector('.nav-links');
 
+    menuButton.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('show');
+      menuButton.setAttribute('aria-expanded', isOpen);
+    });
 
+    document.querySelector('.current-year').textContent = new Date().getFullYear();
+
+    const dateInput = document.getElementById('date');
+    const today = new Date();
+    const localToday = new Date(today.getTime() - today.getTimezoneOffset() * 60000)
+      .toISOString().split('T')[0];
+    dateInput.min = localToday;
+
+    document.getElementById('bookingForm').addEventListener('submit', function(event) {
+      event.preventDefault();
+
+      const name = document.getElementById('name').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const service = document.getElementById('service').value;
+      const date = document.getElementById('date').value;
+      const time = document.getElementById('time').value;
+      const message = document.getElementById('message').value.trim();
+
+      const whatsappMessage =
+        "*ROMA KHAN MAKEOVERS — BOOKING ENQUIRY*\\n\\n" +
+        "*Name:* " + name + "\\n" +
+        "*Phone:* " + phone + "\\n" +
+        "*Service:* " + service + "\\n" +
+        "*Preferred Date:* " + date + "\\n" +
+        "*Preferred Time:* " + (time || "Not specified") + "\\n" +
+        "*Additional Details:* " + (message || "None");
+
+      const whatsappURL =
+        "https://wa.me/919989556147?text=" + encodeURIComponent(whatsappMessage);
+
+      window.open(whatsappURL, '_blank', 'noopener');
+    });
+  </script>
 </body>
 </html>
