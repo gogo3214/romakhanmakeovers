@@ -1374,3 +1374,136 @@ h2 span {
     max-height: 80vh;
   }
 }
+/* =================================
+   DESKTOP LAYOUT CORRECTIONS
+================================= */
+
+/* GALLERY: balanced image grid */
+.portfolio-section {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.portfolio-grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 22px !important;
+  width: 100%;
+  max-width: 1250px;
+  margin: 40px auto 0;
+}
+
+.portfolio-item {
+  display: block !important;
+  width: 100% !important;
+  min-width: 0;
+  height: auto !important;
+  aspect-ratio: 4 / 5 !important;
+  padding: 0 !important;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.portfolio-item img {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+}
+
+/* ABOUT: proper two-column editorial layout */
+.about-story {
+  display: grid !important;
+  grid-template-columns: minmax(280px, 0.85fr) minmax(0, 1.15fr) !important;
+  align-items: center !important;
+  gap: 55px !important;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.about-image {
+  width: 100%;
+  min-width: 0;
+}
+
+.about-image img {
+  display: block;
+  width: 100% !important;
+  height: 560px !important;
+  max-height: 560px !important;
+  object-fit: cover !important;
+}
+
+.about-copy {
+  min-width: 0;
+}
+
+.about-copy p {
+  line-height: 1.9;
+}
+
+/* CONTACT: form fields stacked vertically */
+.booking-section {
+  display: grid !important;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr) !important;
+  align-items: start !important;
+  gap: 65px !important;
+}
+
+form.booking-form {
+  display: block !important;
+  width: 100% !important;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.booking-form label {
+  display: block !important;
+  width: 100%;
+  margin: 20px 0 9px !important;
+}
+
+.booking-form input,
+.booking-form select,
+.booking-form textarea {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100%;
+  box-sizing: border-box !important;
+  margin: 0 !important;
+}
+
+.booking-form button {
+  display: block;
+  width: 100% !important;
+}
+
+/* TABLET AND MOBILE */
+@media (max-width: 850px) {
+  .portfolio-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  .about-story,
+  .booking-section {
+    grid-template-columns: 1fr !important;
+    gap: 35px !important;
+  }
+
+  .about-image img {
+    height: auto !important;
+    max-height: 650px !important;
+  }
+}
+
+@media (max-width: 600px) {
+  .portfolio-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 10px !important;
+  }
+
+  .about-story,
+  .booking-section {
+    padding: 45px 6% !important;
+  }
+}
