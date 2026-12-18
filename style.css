@@ -1507,3 +1507,17 @@ form.booking-form {
     padding: 45px 6% !important;
   }
 }
+
+/* ABOUT PAGE WITHOUT PORTRAIT */
+.about-story {
+  display: block !important;
+  max-width: 950px;
+  margin: 0 auto;
+  padding: 90px 8%;
+}
+
+.about-copy {
+  width: 100%;
+  max-width: 850px;
+  margin: 0 auto;
+}
