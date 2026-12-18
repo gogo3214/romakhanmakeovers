@@ -1915,3 +1915,61 @@ form.booking-form {
     padding: 75px 6%;
   }
 }
+/* MOBILE HAMBURGER MENU FIX */
+
+.menu-toggle {
+  display: none;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 10px;
+  z-index: 1001;
+}
+
+.menu-toggle span {
+  display: block;
+  width: 25px;
+  height: 2px;
+  margin: 6px 0;
+  background: #c8a96e;
+  transition: 0.3s;
+}
+
+@media (max-width: 850px) {
+  .menu-toggle {
+    display: block !important;
+  }
+
+  .site-header .main-nav {
+    position: relative;
+  }
+
+  .site-header .nav-links {
+    display: none !important;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: #090807;
+    flex-direction: column;
+    align-items: center;
+    padding: 25px 0;
+    gap: 22px;
+    z-index: 1000;
+    box-sizing: border-box;
+    border-top: 1px solid rgba(200,169,110,0.25);
+  }
+
+  .site-header .nav-links.is-open {
+    display: flex !important;
+  }
+
+  .site-header .nav-links li {
+    list-style: none;
+  }
+
+  .site-header .nav-links a {
+    color: #f5f0e7;
+    text-decoration: none;
+  }
+}
