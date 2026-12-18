@@ -1521,3 +1521,397 @@ form.booking-form {
   max-width: 850px;
   margin: 0 auto;
 }
+
+/* ==========================================
+   ROMA KHAN - PHOTO FIRST WEBSITE
+   LUXURY EDITORIAL DESIGN
+========================================== */
+
+:root {
+  --photo-gold: #c8a96e;
+  --photo-ivory: #f5f0e7;
+  --photo-black: #090807;
+}
+
+/* PHOTO HOMEPAGE HERO */
+
+.photo-hero {
+  min-height: 78vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 100px 7%;
+  background:
+    radial-gradient(ellipse at center, #252018 0%, #100e0b 48%, #090807 100%);
+  box-sizing: border-box;
+}
+
+.photo-hero .hero-content {
+  max-width: 900px;
+  margin: auto;
+}
+
+.photo-hero h1 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(48px, 8vw, 92px);
+  line-height: 1.05;
+  font-weight: 400;
+  color: var(--photo-ivory);
+  margin: 25px 0;
+}
+
+.photo-hero h1 em,
+.home-intro h2 em,
+.section-heading h2 em,
+.home-booking-cta h2 em,
+.portfolio-hero h1 em {
+  color: var(--photo-gold);
+  font-style: italic;
+}
+
+.photo-hero .hero-description {
+  color: #c9c0b3;
+  font-size: 15px;
+  line-height: 1.8;
+  letter-spacing: 1px;
+  margin-bottom: 35px;
+}
+
+.photo-hero .hero-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+/* INTRODUCTION */
+
+.photo-home-intro {
+  max-width: 850px;
+  margin: auto;
+  padding: 100px 7%;
+  text-align: center;
+}
+
+.photo-home-intro h2 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(38px, 5vw, 62px);
+  line-height: 1.15;
+  font-weight: 400;
+  margin: 25px 0;
+  color: var(--photo-ivory);
+}
+
+.photo-home-intro > p:last-child {
+  max-width: 650px;
+  margin: auto;
+  color: #b8afa1;
+  line-height: 1.9;
+  font-size: 14px;
+}
+
+/* SECTION HEADINGS */
+
+.section-heading {
+  text-align: center;
+  max-width: 750px;
+  margin: 0 auto 50px;
+  padding: 0 18px;
+}
+
+.section-heading h2 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(38px, 5vw, 60px);
+  font-weight: 400;
+  color: var(--photo-ivory);
+  margin: 15px 0;
+}
+
+.section-heading > p:last-child {
+  color: #b8afa1;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* FEATURED HOMEPAGE GRID */
+
+.featured-portfolio {
+  padding: 85px 6%;
+  background: #100e0c;
+}
+
+.featured-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.featured-card {
+  display: block;
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 4 / 5;
+  background: #211d18;
+  text-decoration: none;
+}
+
+.featured-card img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s ease;
+}
+
+.featured-card:hover img {
+  transform: scale(1.045);
+}
+
+.featured-caption {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 75px 28px 28px;
+  background: linear-gradient(transparent, rgba(0,0,0,0.88));
+  color: white;
+}
+
+.featured-caption span,
+.gallery-caption span {
+  display: block;
+  color: var(--photo-gold);
+  font-size: 9px;
+  letter-spacing: 3px;
+  margin-bottom: 10px;
+}
+
+.featured-caption h3 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(27px, 4vw, 42px);
+  font-weight: 400;
+  margin: 0;
+  color: white;
+}
+
+.portfolio-cta {
+  text-align: center;
+  margin-top: 55px;
+}
+
+/* GALLERY PAGE INTRO */
+
+.portfolio-hero {
+  text-align: center;
+  padding: 105px 7% 80px;
+  background: #0d0b09;
+}
+
+.portfolio-hero h1 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(45px, 7vw, 75px);
+  font-weight: 400;
+  color: var(--photo-ivory);
+  margin: 20px 0;
+}
+
+.portfolio-hero > p:last-child {
+  color: #b8afa1;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* GALLERY SECTIONS */
+
+.gallery-section {
+  padding: 80px 6%;
+  max-width: 1450px;
+  margin: auto;
+  scroll-margin-top: 100px;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.gallery-card {
+  position: relative;
+  overflow: hidden;
+  background: #1b1712;
+  aspect-ratio: 4 / 5;
+  min-width: 0;
+}
+
+.gallery-card img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s ease;
+}
+
+.gallery-card:hover img {
+  transform: scale(1.04);
+}
+
+.gallery-caption {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 60px 20px 23px;
+  background: linear-gradient(transparent, rgba(0,0,0,0.85));
+}
+
+.gallery-caption h2 {
+  color: white;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(25px, 3vw, 34px);
+  font-weight: 400;
+  margin: 0;
+}
+
+/* BOOKING CALL TO ACTION */
+
+.home-booking-cta {
+  text-align: center;
+  padding: 100px 7%;
+  background: #15110d;
+}
+
+.home-booking-cta h2 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(38px, 5vw, 60px);
+  color: var(--photo-ivory);
+  font-weight: 400;
+  margin: 20px auto 35px;
+}
+
+/* BUTTONS */
+
+.gold-button {
+  display: inline-block;
+  padding: 16px 27px;
+  border: 1px solid var(--photo-gold);
+  color: var(--photo-ivory);
+  text-decoration: none;
+  font-size: 10px;
+  letter-spacing: 2px;
+  transition: 0.3s ease;
+}
+
+.gold-button:hover {
+  background: var(--photo-gold);
+  color: #090807;
+}
+
+/* FOOTER */
+
+.site-footer {
+  text-align: center;
+  padding: 65px 20px 30px;
+  background: #080706;
+  border-top: 1px solid rgba(200,169,110,0.2);
+}
+
+.footer-brand {
+  display: inline-block;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 29px;
+  letter-spacing: 5px;
+  color: var(--photo-gold);
+  text-decoration: none;
+}
+
+.site-footer p,
+.site-footer small {
+  color: #a69d90;
+  font-size: 11px;
+  line-height: 2;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin: 25px 0;
+}
+
+.footer-links a {
+  color: var(--photo-gold);
+  text-decoration: none;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+/* MOBILE AND TABLET */
+
+@media (max-width: 850px) {
+  .gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  .featured-grid {
+    gap: 17px;
+  }
+
+  .photo-hero {
+    min-height: 65vh;
+  }
+}
+
+@media (max-width: 600px) {
+  .photo-hero {
+    min-height: 62vh;
+    padding: 75px 6%;
+  }
+
+  .photo-hero .hero-actions {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .photo-home-intro {
+    padding: 75px 7%;
+  }
+
+  .featured-portfolio,
+  .gallery-section {
+    padding: 65px 4%;
+  }
+
+  .featured-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .featured-caption {
+    padding: 55px 15px 18px;
+  }
+
+  .gallery-caption {
+    padding: 45px 10px 13px;
+  }
+
+  .featured-caption span,
+  .gallery-caption span {
+    font-size: 8px;
+    letter-spacing: 1.5px;
+  }
+
+  .portfolio-hero {
+    padding: 80px 6% 60px;
+  }
+
+  .home-booking-cta {
+    padding: 75px 6%;
+  }
+}
